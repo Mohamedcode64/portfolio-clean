@@ -1,0 +1,24 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-accent: #e07c4c;
+}
+
+@layer base {
+  html {
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+  body {
+    @apply min-h-screen font-sans text-gray-900 bg-gray-100 antialiased;
+  }
+  #root {
+    @apply min-h-screen;
+  }
+  a {
+    @apply text-inherit no-underline;
+  }
+  ul {
+    @apply list-none;
+  }
+}
